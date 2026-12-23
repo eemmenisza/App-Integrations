@@ -8,7 +8,7 @@ Owner's preferred tools and how they connect. Source: owner instruction, 2026-12
 |---|---|---|---|
 | Primary app builder | **Lovable.ai** | Builds and hosts the product apps (React + Supabase) | Primary [STATED] |
 | Website development | **GoDaddy** + **Lovable.ai** | Build the website (development only, not hosting) | Development [STATED] |
-| Hosting / deployment | **ICOM** | Website deployed on ICOM physical servers in an POPIA-compliant data centre | Production hosting [STATED] |
+| Hosting / deployment | **ICOM** | Website deployed on ICOM physical servers in a POPIA-compliant data centre | Production hosting [STATED] |
 | AI | **Claude** | Coding, writing, agents; connects to the tools below via connectors | Preferred AI [STATED] |
 | Design | **Figma** | UI design, wireframes, design handoff to Lovable | Preferred [STATED] |
 | Meetings / voice | **Plaud** | Records and transcribes meetings and voice notes | Preferred [STATED] |
