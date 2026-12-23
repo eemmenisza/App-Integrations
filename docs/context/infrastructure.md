@@ -5,3 +5,4 @@ ISP 2: Cool Ideas FTTX262093 — 1000/500Mbps Metro Fibre — same premises
 Network: UniFi Dream Machine Pro Max (192.168.1.1)
 NAS: Synology | Solar: Deye SUN-12K — SOLARMAN monitoring
 Secrets: 1Password (Aug 2026) | Second site: 86 Blinkblaar VAN8369 ~19GB/month
+Website hosting: ICOM physical servers, OPA-compliant data centre (developed in GoDaddy + Lovable.ai; deployed to ICOM)

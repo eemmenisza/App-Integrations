@@ -7,7 +7,8 @@ Owner's preferred tools and how they connect. Source: owner instruction, 2026-12
 | Layer | Tool | Role | Status |
 |---|---|---|---|
 | Primary app builder | **Lovable.ai** | Builds and hosts the product apps (React + Supabase) | Primary [STATED] |
-| Website | **GoDaddy** | Domain, DNS and public marketing website | Website development [STATED] |
+| Website development | **GoDaddy** + **Lovable.ai** | Build the website (development only, not hosting) | Development [STATED] |
+| Hosting / deployment | **ICOM** | Website deployed on ICOM physical servers in an OPA-compliant data centre | Production hosting [STATED] |
 | AI | **Claude** | Coding, writing, agents; connects to the tools below via connectors | Preferred AI [STATED] |
 | Design | **Figma** | UI design, wireframes, design handoff to Lovable | Preferred [STATED] |
 | Meetings / voice | **Plaud** | Records and transcribes meetings and voice notes | Preferred [STATED] |
@@ -22,7 +23,8 @@ Plaud (meeting notes, transcripts)
    └─> Claude (summarise into specs, tasks, decisions)
           └─> Figma / Paper (sketch -> UI design)
                  └─> Lovable.ai (build app: React + Supabase)
-                        └─> GoDaddy (domain + DNS points to Lovable deploy / website)
+                        └─> GoDaddy + Lovable (website development)
+                               └─> ICOM (deployment on physical servers, OPA-compliant data centre)
                         └─> GitHub (all code + context; Lovable two-way sync)
                                └─> Copilot (Claw apps, Actions, scripts e.g. scripts/sync-axxess.ps1)
 ```
@@ -36,7 +38,8 @@ Plaud (meeting notes, transcripts)
 - **Lovable <-> GitHub:** Connect each Lovable project to GitHub (Lovable: GitHub > Connect) for two-way sync, so all app code lands in eemmenisza repos [INFERRED — confirm against current Lovable docs].
 - **Copilot -> GitHub:** Copilot (in VS Code, or the Copilot coding agent assigned to GitHub issues) works on Claw-type apps and automation in their repos; changes arrive as pull requests for owner review [INFERRED].
 - **Claude + Copilot split:** Copilot for Claw apps and automation; Claude for planning, specs, docs, Lovable builds and cross-tool work (Plaud, Notion, Gmail etc.) [INFERRED from owner preference].
-- **GoDaddy <- Lovable:** Connect a custom domain to a Lovable project: in Lovable, Settings > Domains, then add the DNS records Lovable gives (A / CNAME) in GoDaddy DNS Management [INFERRED — confirm against current Lovable docs].
+- **GoDaddy + Lovable -> ICOM:** The website is developed in GoDaddy and Lovable.ai but deployed on ICOM physical infrastructure, not on GoDaddy or Lovable hosting [STATED]. Build output (from the GitHub repo) is deployed to the ICOM servers [INFERRED — deployment method to be confirmed].
+- **Compliance:** ICOM data centre is OPA-compliant [STATED]. Production data stays on ICOM infrastructure in line with that [INFERRED].
 
 ## Open items (Owner Decision Queue)
 
@@ -44,6 +47,8 @@ Plaud (meeting notes, transcripts)
 - [ ] Copilot coding agent: enable it on the relevant repos and set branch protection so its PRs need owner approval.
 
 - [ ] Figma connector is not yet connected in Claude — connect it to let Claude read designs directly.
-- [ ] Decide: GoDaddy hosts the marketing site (GoDaddy Website Builder) **or** only the domain/DNS, with the site built in Lovable.
+- [ ] Confirm the deployment method to ICOM (e.g. GitHub Actions over SSH/SFTP, manual upload, or ICOM control panel) so Copilot can automate it.
+- [ ] Confirm where the domain's DNS is managed (GoDaddy or ICOM).
+- [ ] Confirm what "OPA" stands for here (or whether POPIA was meant).
 - [ ] Confirm which "Paper" app (icon: coloured brush strokes) so export steps can be documented.
 - [ ] AI_CONTEXT.md lists model `claude-sonnet-4-6`; confirm whether to update to a current Claude model.
